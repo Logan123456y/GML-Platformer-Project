@@ -1,0 +1,1 @@
+Ogame.alarm[0] = 40;
